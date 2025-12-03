@@ -1,0 +1,30 @@
+/* Responsive Styles */
+
+@media (max-width: 768px) {
+
+    /* Stack grid columns on mobile */
+    .grid-12>* {
+        grid-column: span 12 !important;
+    }
+
+    /* Navigation */
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+
+    /* Typography */
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+}

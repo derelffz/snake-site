@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Checklist - Responsible Snake Care</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/checklist.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Responsible Snake Care</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="before-you-buy.html">Before You Buy</a></li>
+                    <li><a href="care-basics.html">Care Basics</a></li>
+                    <li><a href="species-profiles.html">Species</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="setup-checklist.html">Checklist</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mt-2">
+        <h2>Setup Checklist</h2>
+        <p class="mb-2">Ensure you have everything ready <strong>before</strong> bringing your snake home.</p>
+
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <p id="progress-text" class="text-center mb-2 font-weight-bold">0% Complete</p>
+
+        <div class="checklist-group">
+            <h3>Enclosure</h3>
+            <div class="checklist-item">
+                <input type="checkbox" id="c1">
+                <label for="c1">Secure enclosure (escape-proof)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="c2">
+                <label for="c2">Substrate (Aspen, Coco coir, etc.)</label>
+            </div>
+        </div>
+
+        <div class="checklist-group mt-1">
+            <h3>Heating & Lighting</h3>
+            <div class="checklist-item">
+                <input type="checkbox" id="c3">
+                <label for="c3">Heat source (Lamp/DHP)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="c4">
+                <label for="c4">Thermostat (Crucial!)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="c5">
+                <label for="c5">Digital Thermometer/Hygrometer</label>
+            </div>
+        </div>
+
+        <div class="checklist-group mt-1">
+            <h3>Decor</h3>
+            <div class="checklist-item">
+                <input type="checkbox" id="c6">
+                <label for="c6">Two hides (Warm & Cool)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="c7">
+                <label for="c7">Water bowl (Heavy)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="c8">
+                <label for="c8">Enrichment (Branches, plants)</label>
+            </div>
+        </div>
+
+        <button onclick="window.print()" class="btn mt-2">Print Checklist</button>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Responsible Snake Care. All rights reserved.</p>
+            <p id="last-modified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>

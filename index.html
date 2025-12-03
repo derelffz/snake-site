@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<!-- Rubric #1: The index page (home page) -->
+<!-- Rubric #6: Responsive Web Design (meta viewport) -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsible Snake Care - Home</title>
+    <link rel="stylesheet" href="css/style.css"> <!-- Rubric #2: CSS file -->
+    <link rel="stylesheet" href="css/responsive.css"> <!-- Rubric #7: RWD Layout -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- Rubric #13: JQuery -->
+    <script src="js/main.js" defer></script> <!-- Rubric #11: JavaScript -->
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Responsible Snake Care</h1>
+            <nav>
+                <!-- Rubric #5: Navigation menus and Links -->
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="before-you-buy.html">Before You Buy</a></li>
+                    <li><a href="care-basics.html">Care Basics</a></li>
+                    <li><a href="species-profiles.html">Species</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="setup-checklist.html">Checklist</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mt-2">
+        <!-- Hero Section -->
+        <!-- Rubric #8: Images and Icons -->
+        <section class="hero text-center mb-2">
+            <img src="assets/images/Hero.png" alt="Responsible Snake Care Hero Image" class="mb-1 w-100">
+            <h2>Your Guide to Ethical Snake Husbandry</h2>
+            <p class="mb-1">From "Should I buy a snake?" to safe day-to-day care.</p>
+            <div class="cta-buttons">
+                <a href="before-you-buy.html" class="btn">Before You Buy</a>
+                <a href="setup-checklist.html" class="btn">Setup Checklist</a>
+            </div>
+        </section>
+
+        <!-- Core Cards -->
+        <section class="grid-12 mb-2">
+            <div class="card interactive-card col-span-4 cursor-pointer" onclick="openModal('mission-modal')">
+                <img src="assets/images/Mission-icon.png" alt="Mission Icon" class="mb-1 img-center">
+                <h3 class="text-center">Our Mission</h3>
+                <p>To provide clear, evidence-informed content for first-time owners and animal-welfare advocates.
+                    <strong>(Click to read more)</strong></p>
+            </div>
+            <div class="card interactive-card col-span-4 cursor-pointer" onclick="openModal('myths-modal')">
+                <img src="assets/images/Myths-icon.png" alt="Myths Icon" class="mb-1 img-center">
+                <h3 class="text-center">Common Myths</h3>
+                <p>Dispelling misconceptions about snake behavior, danger, and care requirements. <strong>(Click to read
+                        more)</strong></p>
+            </div>
+            <div class="card interactive-card col-span-4 cursor-pointer" onclick="openModal('who-modal')">
+                <img src="assets/images/who-icon.jpg" alt="Who Icon" class="mb-1 img-center">
+                <h3 class="text-center">Who Should Own?</h3>
+                <p>Understanding if a snake is the right pet for your lifestyle and commitment level. <strong>(Click to
+                        read more)</strong></p>
+            </div>
+        </section>
+
+        <!-- Modals -->
+        <div id="mission-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('mission-modal')">&times;</span>
+                <h2>Our Mission</h2>
+                <p>At Responsible Snake Care, we believe that every reptile deserves a life of thriving, not just
+                    surviving.</p>
+                <p>Our mission is to bridge the gap between old-school "rack system" keeping and modern, science-based
+                    husbandry. We advocate for:</p>
+                <ul class="list-disc-padded mt-1-list">
+                    <li><strong>Enrichment:</strong> Providing mental stimulation through complex environments.</li>
+                    <li><strong>Space:</strong> Enclosures that allow full stretching and exercise.</li>
+                    <li><strong>Choice:</strong> Giving animals control over their thermoregulation and security.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="myths-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('myths-modal')">&times;</span>
+                <h2>Common Myths Busted</h2>
+                <p>Snakes are often misunderstood creatures. Let's clear up some common misconceptions:</p>
+                <ul class="list-disc-padded mt-1-list">
+                    <li><strong>Myth: Snakes are slimy.</strong><br>Fact: Snakes have dry, smooth scales made of
+                        keratin, just like your fingernails.</li>
+                    <li><strong>Myth: Snakes are aggressive.</strong><br>Fact: Snakes are defensive. They only bite when
+                        they feel threatened and have no escape route.</li>
+                    <li><strong>Myth: Snakes grow to the size of their tank.</strong><br>Fact: This is false. A snake
+                        will grow to its genetic potential regardless of cage size. Stunting them in small cages is
+                        cruel.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="who-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('who-modal')">&times;</span>
+                <h2>Who Should Own a Snake?</h2>
+                <p>Snakes make amazing pets, but they aren't for everyone. You should consider a snake if:</p>
+                <ul class="list-disc-padded mt-1-list">
+                    <li><strong>You are patient:</strong> Snakes are not like dogs; they don't crave constant affection.
+                    </li>
+                    <li><strong>You are committed:</strong> Many species live 20-30+ years.</li>
+                    <li><strong>You are okay with feeding whole prey:</strong> Most snakes eat frozen-thawed rodents.
+                        There is no getting around this.</li>
+                    <li><strong>You have the budget:</strong> Proper heating, lighting, and vet care can be expensive
+                        upfront.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Features & Resources -->
+        <section class="grid-12 mb-2">
+            <!-- Left Feature: Beginner Species -->
+            <div class="col-span-8">
+                <h2>Beginner Species</h2>
+                <div class="grid-12">
+                    <div class="card col-span-4">
+                        <img src="assets/images/cornsnake.jpg" alt="Corn Snake">
+                        <h4>Corn Snake</h4>
+                        <p>Docile and hardy, perfect for beginners.</p>
+                        <a href="species-profiles.html#corn-snake">Read Profile &rarr;</a>
+                    </div>
+                    <div class="card col-span-4">
+                        <img src="assets/images/Rosyboa.jpg" alt="Rosy Boa">
+                        <h4>Rosy Boa</h4>
+                        <p>Slow-moving and manageable size.</p>
+                        <a href="species-profiles.html#rosy-boa">Read Profile &rarr;</a>
+                    </div>
+                    <div class="card col-span-4">
+                        <img src="assets/images/Westernhognose.jpg" alt="Western Hognose">
+                        <h4>Western Hognose</h4>
+                        <p>Unique personality with a cute upturned nose.</p>
+                        <a href="species-profiles.html#western-hognose">Read Profile &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Rail: Resources -->
+            <aside class="col-span-4">
+                <div class="card">
+                    <h3>Resources</h3>
+                    <ul class="list-disc-padded">
+                        <li><a href="enclosures-heating.html">Heating & Enclosures</a></li>
+                        <li><a href="lighting-uvb.html">Lighting & UVB</a></li>
+                        <li><a href="enclosures-heating.html#hides">Hides & Enrichment</a></li>
+                        <li><a href="health-vet.html">Health & Vet Care</a></li>
+                        <li><a href="resources.html#vet-finder">Vet Finder</a></li>
+                        <li><a href="resources.html#rescues">Rescues & Adoption</a></li>
+                    </ul>
+                    <hr class="mt-1 mb-1">
+                    <h4>Retailers</h4>
+                    <p>Trusted places to buy supplies.</p>
+                    <a href="resources.html#retailers" class="btn mt-1 text-small">View Retailers</a>
+                    <p class="mt-1 text-small-gray"><em>Disclaimer: Always do your own
+                            research.</em></p>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Responsible Snake Care. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+            </div>
+            <!-- Rubric #15: Date last modified (Javascript) -->
+            <p id="last-modified" class="mt-1 text-small"></p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Responsible Snake Care</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+    <script>
+        function validateForm(event) {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            if (name.length < 2) {
+                alert('Name must be at least 2 characters.');
+                event.preventDefault();
+                return false;
+            }
+            if (!email.includes('@')) {
+                alert('Please enter a valid email.');
+                event.preventDefault();
+                return false;
+            }
+            if (message.length < 10) {
+                alert('Message must be at least 10 characters.');
+                event.preventDefault();
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Responsible Snake Care</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="before-you-buy.html">Before You Buy</a></li>
+                    <li><a href="care-basics.html">Care Basics</a></li>
+                    <li><a href="species-profiles.html">Species</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="setup-checklist.html">Checklist</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mt-2">
+        <h2>Contact Us</h2>
+        <p class="mb-2">Have questions? Reach out!</p>
+
+        <form action="#" method="POST" onsubmit="validateForm(event)">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option value="general">General Inquiry</option>
+                    <option value="care">Care Question</option>
+                    <option value="feedback">Website Feedback</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Responsible Snake Care. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+            </div>
+            <p id="last-modified" class="mt-1 text-small"></p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Basics - Responsible Snake Care</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/converter.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Responsible Snake Care</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="before-you-buy.html">Before You Buy</a></li>
+                    <li><a href="care-basics.html">Care Basics</a></li>
+                    <li><a href="species-profiles.html">Species</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="setup-checklist.html">Checklist</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mt-2">
+        <h2>Care Basics</h2>
+        <p class="mb-2">The fundamental pillars of keeping a snake healthy.</p>
+
+        <section class="grid-12">
+            <div class="col-span-8">
+                <h3>The "Big Three"</h3>
+                <p>Every snake needs three things to survive:</p>
+                <ul class="mt-1 list-disc-padded">
+                    <li><strong>Heat:</strong> Snakes are ectothermic (cold-blooded).</li>
+                    <li><strong>Humidity:</strong> Essential for shedding and respiratory health.</li>
+                    <li><strong>Security:</strong> Hides and clutter to feel safe.</li>
+                </ul>
+
+                <h3 class="mt-2">Daily Routine</h3>
+                <p>Follow these steps every day to ensure your snake is happy:</p>
+                <ol class="mt-1 list-disc-padded" style="list-style-type: decimal;">
+                    <li>Check temperatures (Hot and Cool side).</li>
+                    <li>Check humidity levels.</li>
+                    <li>Change water bowl if dirty.</li>
+                    <li>Spot clean any waste.</li>
+                </ol>
+            </div>
+            <aside class="col-span-4">
+                <div class="card">
+                    <h4>Did you know?</h4>
+                    <p>Snakes don't have eyelids! They have a clear scale called a "spectacle" over their eyes.</p>
+                </div>
+            </aside>
+        </section>
+
+        <hr class="mt-2 mb-2">
+
+        <!-- Rubric #11: JavaScript usage (Unit Converter) -->
+        <section class="card">
+            <h3>Temperature Converter</h3>
+            <p>Most care guides use Fahrenheit, but some use Celsius. Use this tool to convert.</p>
+            <form id="temp-converter" class="mt-1">
+                <div class="grid-12">
+                    <div class="col-span-6">
+                        <label for="fahrenheit">Fahrenheit (°F)</label>
+                        <input type="number" id="fahrenheit" placeholder="e.g. 85">
+                    </div>
+                    <div class="col-span-6">
+                        <label for="celsius">Celsius (°C)</label>
+                        <input type="number" id="celsius" placeholder="e.g. 29">
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Responsible Snake Care. All rights reserved.</p>
+            <p id="last-modified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>
